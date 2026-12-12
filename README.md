@@ -1,5 +1,7 @@
 # Anomaly Studio — Version 0.7
 
+[![Anomaly UI Studio releases](https://img.shields.io/github/downloads/SBDG-0/crispy_Anomaly_UI_Studio/total)](https://github.com/SBDG-0/crispy_Anomaly_UI_Studio/releases)
+
 ## Description
 
 A native Rust editor for S.T.A.L.K.E.R. Anomaly mod authors, combining UI layout editing and icon definition editing in one application. This repository is now the home of the combined studio and replaces the standalone UI Studio application.
