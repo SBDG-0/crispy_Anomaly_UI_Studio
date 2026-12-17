@@ -8,8 +8,6 @@ A native Rust editor for S.T.A.L.K.E.R. Anomaly mod authors, combining UI layout
 
 ## Preview
 
-The following screenshots show the earlier UI Studio and Icon Studio interfaces. Version 0.7 adds the shared mode bar and direct source saving.
-
 <table>
   <tr>
     <th width="50%">UI Editor</th>
@@ -17,10 +15,10 @@ The following screenshots show the earlier UI Studio and Icon Studio interfaces.
   </tr>
   <tr>
     <td>
-      <img src=".images/AnomalyUIStudio_actor_menu.png" alt="UI Editor — actor menu" width="450" />
+      <img src=".images/AnomalyStudio1.png" alt="UI Editor" width="450" />
     </td>
     <td>
-      <img src=".images/ltx_mod_system_icon.png" alt="ltx_mod_system_icon" width="450" />
+      <img src=".images/AnomalyStudio2.png" alt="Icon Editor" width="450" />
     </td>
   </tr>
 </table>
@@ -84,40 +82,21 @@ The workflow uses GitHub's built-in token; no personal token is required. Manual
 
 ## More screenshots
 
-The following screenshots show the earlier UI Studio and Icon Studio interfaces. Version 0.7 adds the shared mode bar and direct source saving.
-
 <table>
   <tr>
-    <td width="33%">
-      <img src=".images/AnomalyUIStudio_ui_items_cook.png" alt="UI Editor — ui items cook" width="300" />
+    <td>
+      <img src=".images/AnomalyStudio6.png" alt="Icon Editor — Layout 1" width="450" />
     </td>
-    <td width="33%">
-      <img src=".images/AnomalyUIStudio_ui_mm_save_dlg.png" alt="UI Editor — ui mm save dlg" width="300" />
-    </td>
-    <td width="33%">
-      <img src=".images/AnomalyUIStudio_ui_wheel_companion.png" alt="UI Editor — ui wheel companion" width="300" />
+    <td>
+      <img src=".images/AnomalyStudio4.png" alt="Icon Editor — Layout 2" width="450" />
     </td>
   </tr>
   <tr>
     <td>
-      <img src=".images/ltx_mod_system_moved.png" alt="ltx_mod_system_moved" width="300" />
+      <img src=".images/AnomalyStudio5.png" alt="Icon Editor" width="450" />
     </td>
     <td>
-      <img src=".images/ltx_icon_override.png" alt="ltx_icon_override" width="300" />
-    </td>
-    <td>
-      <img src=".images/ltx_upgrade_icon.png" alt="ltx_upgrade_icon" width="300" />
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src=".images/ltx_hd_framework.png" alt="ltx_hd_framework" width="300" />
-    </td>
-    <td>
-      <img src=".images/xml_indicators.png" alt="xml_indicators" width="300" />
-    </td>
-    <td>
-      <img src=".images/xml_ui_icon.png" alt="xml_ui_icon" width="300" />
+      <img src=".images/AnomalyStudio3.png" alt="UI Editor — Settings" width="450" />
     </td>
   </tr>
 </table>
