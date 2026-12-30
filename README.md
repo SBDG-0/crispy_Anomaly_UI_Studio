@@ -111,4 +111,4 @@ Distributed under the [MIT License](LICENSE).
 
 ---
 
-made with ❤️ by SavageBulldogOG
+made with ❤️ by SavageBulldog
